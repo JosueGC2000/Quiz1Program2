@@ -1,0 +1,23 @@
+C:\Users\josue\OneDrive\Desktop\Universidad\Estructura de datos\tarea1\tarea1\bin\Debug\net8.0\tarea1.exe
+C:\Users\josue\OneDrive\Desktop\Universidad\Estructura de datos\tarea1\tarea1\bin\Debug\net8.0\tarea1.dll
+C:\Users\josue\OneDrive\Desktop\Universidad\Estructura de datos\tarea1\tarea1\obj\Debug\net8.0\tarea1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\josue\OneDrive\Desktop\Universidad\Estructura de datos\tarea1\tarea1\obj\Debug\net8.0\tarea1.AssemblyInfoInputs.cache
+C:\Users\josue\OneDrive\Desktop\Universidad\Estructura de datos\tarea1\tarea1\obj\Debug\net8.0\tarea1.AssemblyInfo.cs
+C:\Users\josue\OneDrive\Desktop\Universidad\Estructura de datos\tarea1\tarea1\obj\Debug\net8.0\tarea1.csproj.CoreCompileInputs.cache
+C:\Users\josue\OneDrive\Desktop\Universidad\Estructura de datos\tarea1\tarea1\obj\Debug\net8.0\tarea1.dll
+C:\Users\josue\OneDrive\Desktop\Universidad\Estructura de datos\tarea1\tarea1\obj\Debug\net8.0\refint\tarea1.dll
+C:\Users\josue\OneDrive\Desktop\Universidad\Estructura de datos\tarea1\tarea1\obj\Debug\net8.0\tarea1.pdb
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\tarea1\tarea1\bin\Debug\net8.0\tarea1.exe
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\tarea1\tarea1\bin\Debug\net8.0\tarea1.deps.json
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\tarea1\tarea1\bin\Debug\net8.0\tarea1.runtimeconfig.json
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\tarea1\tarea1\bin\Debug\net8.0\tarea1.dll
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\tarea1\tarea1\bin\Debug\net8.0\tarea1.pdb
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\tarea1\tarea1\obj\Debug\net8.0\tarea1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\tarea1\tarea1\obj\Debug\net8.0\tarea1.AssemblyInfoInputs.cache
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\tarea1\tarea1\obj\Debug\net8.0\tarea1.AssemblyInfo.cs
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\tarea1\tarea1\obj\Debug\net8.0\tarea1.csproj.CoreCompileInputs.cache
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\tarea1\tarea1\obj\Debug\net8.0\tarea1.dll
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\tarea1\tarea1\obj\Debug\net8.0\refint\tarea1.dll
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\tarea1\tarea1\obj\Debug\net8.0\tarea1.pdb
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\tarea1\tarea1\obj\Debug\net8.0\tarea1.genruntimeconfig.cache
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\tarea1\tarea1\obj\Debug\net8.0\ref\tarea1.dll

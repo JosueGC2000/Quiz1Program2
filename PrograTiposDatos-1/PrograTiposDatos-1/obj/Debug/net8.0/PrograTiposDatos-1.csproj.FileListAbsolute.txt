@@ -1,0 +1,14 @@
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\PrograTiposDatos-1\PrograTiposDatos-1\bin\Debug\net8.0\PrograTiposDatos-1.exe
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\PrograTiposDatos-1\PrograTiposDatos-1\bin\Debug\net8.0\PrograTiposDatos-1.deps.json
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\PrograTiposDatos-1\PrograTiposDatos-1\bin\Debug\net8.0\PrograTiposDatos-1.runtimeconfig.json
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\PrograTiposDatos-1\PrograTiposDatos-1\bin\Debug\net8.0\PrograTiposDatos-1.dll
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\PrograTiposDatos-1\PrograTiposDatos-1\bin\Debug\net8.0\PrograTiposDatos-1.pdb
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\PrograTiposDatos-1\PrograTiposDatos-1\obj\Debug\net8.0\PrograTiposDatos-1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\PrograTiposDatos-1\PrograTiposDatos-1\obj\Debug\net8.0\PrograTiposDatos-1.AssemblyInfoInputs.cache
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\PrograTiposDatos-1\PrograTiposDatos-1\obj\Debug\net8.0\PrograTiposDatos-1.AssemblyInfo.cs
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\PrograTiposDatos-1\PrograTiposDatos-1\obj\Debug\net8.0\PrograTiposDatos-1.csproj.CoreCompileInputs.cache
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\PrograTiposDatos-1\PrograTiposDatos-1\obj\Debug\net8.0\PrograTiposDatos-1.dll
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\PrograTiposDatos-1\PrograTiposDatos-1\obj\Debug\net8.0\refint\PrograTiposDatos-1.dll
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\PrograTiposDatos-1\PrograTiposDatos-1\obj\Debug\net8.0\PrograTiposDatos-1.pdb
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\PrograTiposDatos-1\PrograTiposDatos-1\obj\Debug\net8.0\PrograTiposDatos-1.genruntimeconfig.cache
+C:\Users\josue\OneDrive\Desktop\Universidad\Programacion 2\PrograTiposDatos-1\PrograTiposDatos-1\obj\Debug\net8.0\ref\PrograTiposDatos-1.dll
